@@ -385,7 +385,20 @@
     </collision>
   </link>
   <link name="L_ee" />
-  <link name="L_robotiq" />
+  <link name="L_robotiq">
+    <visual>
+      <origin xyz="0 0.0934 -0.24" rpy="1.5707963 0 0" />
+      <geometry>
+        <mesh filename="meshes/visual/robotiq_2f85.glb" scale="0.001 0.001 0.001" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0.0934 -0.24" rpy="1.5707963 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/robotiq_2f85.obj" />
+      </geometry>
+    </collision>
+  </link>
   <link name="R_arm_l1">
     <inertial>
       <origin xyz="0.02833 -0.05 0.0054" rpy="0 0 0" />
@@ -539,7 +552,20 @@
     </collision>
   </link>
   <link name="R_ee" />
-  <link name="R_robotiq" />
+  <link name="R_robotiq">
+    <visual>
+      <origin xyz="0 0.0934 -0.24" rpy="1.5707963 0 0" />
+      <geometry>
+        <mesh filename="meshes/visual/robotiq_2f85.glb" scale="0.001 0.001 0.001" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0.0934 -0.24" rpy="1.5707963 0 0" />
+      <geometry>
+        <mesh filename="meshes/collision/robotiq_2f85.obj" />
+      </geometry>
+    </collision>
+  </link>
   <link name="lidar">
     <inertial>
       <origin xyz="-0.00548 3.47734E-05 -0.00608" rpy="0 0 0" />
