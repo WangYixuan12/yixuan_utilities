@@ -24,6 +24,7 @@ def recursively_save_dict_contents_to_group(
             # h5file[path + key] = item
             if key not in config_dict:
                 config_dict[key] = {}
+            config_dict[key].setdefault("dtype", item.dtype)
             dset = h5file.create_dataset(
                 path + key, shape=item.shape, **config_dict[key]
             )
