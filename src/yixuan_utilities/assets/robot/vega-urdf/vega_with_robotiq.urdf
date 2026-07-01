@@ -862,8 +862,10 @@
     <parent link="L_arm_l8" />
     <child link="L_ee" />
   </joint>
+  <!-- rpy z=+pi/2: real Robotiq finger-open axis is L_ee y (not x); rolls the mesh +
+       proxy collision spheres onto the physical mount so WBC self-collision matches HW. -->
   <joint name="L_robotiq_j0" type="fixed">
-    <origin xyz="0 0 0.24" rpy="0 0 0" />
+    <origin xyz="0 0 0.24" rpy="0 0 1.5708" />
     <parent link="L_ee" />
     <child link="L_robotiq" />
   </joint>
@@ -928,8 +930,10 @@
     <parent link="R_arm_l8" />
     <child link="R_ee" />
   </joint>
+  <!-- rpy z=+pi/2: real Robotiq finger-open axis is R_ee y (not x); rolls the mesh +
+       proxy collision spheres onto the physical mount so WBC self-collision matches HW. -->
   <joint name="R_robotiq_j0" type="fixed">
-    <origin xyz="0 0 0.24" rpy="0 0 0" />
+    <origin xyz="0 0 0.24" rpy="0 0 1.5708" />
     <parent link="R_ee" />
     <child link="R_robotiq" />
   </joint>
